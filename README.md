@@ -1,7 +1,7 @@
 <div align="center">
 
-<a href="https://bitwise-ops.com">
-  <img src="assets/terminal.svg" alt="joao@bitwise-ops:~$ whoami: João Leonello, Full Stack Developer" width="100%" />
+<a href="https://bitwiseops.com.br">
+  <img src="assets/terminal.svg" alt="joao@bitwise-ops:~$ whoami: João Leonello, Software Engineer" width="100%" />
 </a>
 
 <br/>
